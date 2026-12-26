@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "fallback": "/images/placeholder.png",
+  "products": [
+    {
+      "sku": "nike-air-max-90",
+      "title": "Air Max 90",
+      "brand": "Nike",
+      "category": "shoes",
+      "price": 3800,
+      "description": "A cushioned everyday sneaker with a clean, versatile profile.",
+      "rating": 4.8,
+      "reviewCount": 124,
+      "sizes": ["40", "41", "42", "43", "44"],
+      "stock": 18,
+      "colors": [
+        { "name": "White", "hex": "#F4F4F4", "image": "/images/shoes/nike-air-max-white.jpeg" },
+        { "name": "Black", "hex": "#171717", "image": "/images/shoes/nike-air-max-black.jpeg" }
+      ]
+    },
+    {
+      "sku": "puma-rs-x-red",
+      "title": "RS-X Red",
+      "brand": "Puma",
+      "category": "shoes",
+      "price": 3500,
+      "description": "A bold red trainer with a sculpted, everyday sole.",
+      "rating": 4.6,
+      "reviewCount": 82,
+      "sizes": ["40", "41", "42", "43", "44"],
+      "stock": 12,
+      "colors": [
+        { "name": "Red", "hex": "#C91426", "image": "/images/shoes/puma-rs-x-red.jpeg" }
+      ]
+    },
+    {
+      "sku": "nike-pegasus-black",
+      "title": "Pegasus Trail",
+      "brand": "Nike",
+      "category": "shoes",
+      "price": 4000,
+      "description": "A lightweight black running shoe with a grippy, cushioned sole.",
+      "rating": 4.7,
+      "reviewCount": 96,
+      "sizes": ["40", "41", "42", "43", "44"],
+      "stock": 9,
+      "colors": [
+        { "name": "Black", "hex": "#171717", "image": "/images/shoes/nike-pegasus-black.jpeg" }
+      ]
+    },
+    {
+      "sku": "zara-cargo-pants-sand",
+      "title": "Cargo Trousers",
+      "brand": "Zara",
+      "category": "pants",
+      "price": 2500,
+      "description": "Relaxed cargo trousers in a neutral sand tone.",
+      "rating": 4.5,
+      "reviewCount": 63,
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 16,
+      "colors": [
+        { "name": "Sand", "hex": "#CFC3A8", "image": "/images/pants/zara-cargo-sand.jpeg" }
+      ]
+    },
+    {
+      "sku": "zara-essential-tee",
+      "title": "Essential Cotton T-shirt",
+      "brand": "Zara",
+      "category": "tshirts",
+      "price": 1800,
+      "description": "A soft, plain cotton T-shirt for everyday wear.",
+      "rating": 4.4,
+      "reviewCount": 211,
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 25,
+      "colors": [
+        { "name": "Black", "hex": "#181818", "image": "/images/tshirts/zara-essential-black.jpeg" },
+        { "name": "Red", "hex": "#CE2932", "image": "/images/tshirts/zara-essential-red.jpeg" },
+        { "name": "White", "hex": "#F3F3F3", "image": "/images/tshirts/zara-essential-white.jpeg" }
+      ]
+    },
+    {
+      "sku": "nike-club-tee-green",
+      "title": "Club T-shirt",
+      "brand": "Nike",
+      "category": "tshirts",
+      "price": 2000,
+      "description": "A comfortable cotton T-shirt in deep green.",
+      "rating": 4.7,
+      "reviewCount": 104,
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 19,
+      "colors": [
+        { "name": "Green", "hex": "#164B38", "image": "/images/tshirts/nike-club-green.jpeg" }
+      ]
+    },
+    {
+      "sku": "pull-and-bear-collegiate-tee",
+      "title": "Collegiate Graphic T-shirt",
+      "brand": "Pull&Bear",
+      "category": "tshirts",
+      "price": 1900,
+      "description": "A relaxed-fit graphic T-shirt in washed navy.",
+      "rating": 4.3,
+      "reviewCount": 77,
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 15,
+      "colors": [
+        { "name": "Navy", "hex": "#283747", "image": "/images/tshirts/pullbear-collegiate-navy.jpeg" }
+      ]
+    },
+    {
+      "sku": "puma-track-jacket",
+      "title": "Track Jacket",
+      "brand": "Puma",
+      "category": "jackets",
+      "price": 3200,
+      "description": "A lightweight zip jacket with a clean athletic finish.",
+      "rating": 4.6,
+      "reviewCount": 68,
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 11,
+      "colors": [
+        { "name": "Black", "hex": "#1B1B1B", "image": "/images/jackets/puma-track-black.jpeg" },
+        { "name": "Red", "hex": "#D92627", "image": "/images/jackets/puma-track-red.jpeg" }
+      ]
+    },
+    {
+      "sku": "zara-denim-jacket",
+      "title": "Denim Jacket",
+      "brand": "Zara",
+      "category": "jackets",
+      "price": 3500,
+      "description": "A timeless blue denim jacket with a structured fit.",
+      "rating": 4.5,
+      "reviewCount": 49,
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 8,
+      "colors": [
+        { "name": "Blue", "hex": "#58748D", "image": "/images/jackets/zara-denim-blue.jpeg" }
+      ]
+    },
+    {
+      "sku": "rolex-submariner-steel",
+      "title": "Submariner Steel",
+      "brand": "Rolex",
+      "category": "watches",
+      "price": 4000,
+      "description": "A stainless-steel dive watch with a black dial.",
+      "rating": 4.9,
+      "reviewCount": 22,
+      "sizes": ["One Size"],
+      "stock": 2,
+      "colors": [
+        { "name": "Steel", "hex": "#A6A6A6", "image": "/images/watches/rolex-submariner-steel.jpeg" }
+      ]
+    },
+    {
+      "sku": "nike-club-cap-black",
+      "title": "Club Cap",
+      "brand": "Nike",
+      "category": "caps",
+      "price": 1500,
+      "description": "A classic black cotton cap with an adjustable fit.",
+      "rating": 4.6,
+      "reviewCount": 91,
+      "sizes": ["One Size"],
+      "stock": 20,
+      "colors": [
+        { "name": "Black", "hex": "#171717", "image": "/images/caps/nike-club-cap-black.jpeg" }
+      ]
+    }
+  ]
+}

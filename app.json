@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "ITC Club",
+    "slug": "itc-shop",
+    "version": "1.0.0",
+    "scheme": "itc",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/images/itc-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.example.itctemplate"
+    },
+    "android": {
+      "package": "com.example.itctemplate"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
